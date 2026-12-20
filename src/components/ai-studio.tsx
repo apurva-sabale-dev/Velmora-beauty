@@ -63,8 +63,8 @@ export function AiStudioSection({ compact = false }: { compact?: boolean }) {
   const [active, setActive] = useState<ToolId>("analyzer");
 
   return (
-    <section id="ai-studio" className={`border-y border-border/60 bg-secondary/25 ${compact ? "px-6 py-10 lg:px-10 lg:py-14" : "px-6 py-12 lg:px-10 lg:py-16"}`}>
-      <div className="mx-auto max-w-[1280px]">
+    <section id="ai-studio" className={`border-y border-border/60 bg-secondary/25 ${compact ? "px-4 py-10 sm:px-6 lg:px-10 lg:py-14" : "px-4 py-12 sm:px-6 lg:px-10 lg:py-16"}`}>
+      <div className="mx-auto max-w-[1380px]">
         <div className="ai-heading section-heading flex flex-wrap items-end justify-between gap-5">
           <div>
             <p className="eyebrow">
@@ -80,7 +80,7 @@ export function AiStudioSection({ compact = false }: { compact?: boolean }) {
         </div>
 
         <div
-          className="-mx-6 mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto px-6 pb-2 md:mx-0 md:mt-10 md:grid md:grid-cols-4 md:overflow-visible md:px-0 md:pb-0"
+          className="-mx-4 mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:-mx-6 sm:px-6 md:mx-0 md:mt-10 md:grid md:grid-cols-4 md:overflow-visible md:px-0 md:pb-0"
           role="tablist"
           aria-label="AI Studio tools"
         >

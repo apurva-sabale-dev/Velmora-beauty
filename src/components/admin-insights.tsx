@@ -183,7 +183,7 @@ function VisitorsTab() {
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className={eyebrow}>Recover revenue</p>
-            <h2 className="font-display mt-1 inline-flex items-center gap-2 text-3xl">
+            <h2 className="font-display mt-1 inline-flex items-center gap-2 text-2xl sm:text-3xl">
               <AlertTriangle className="size-5 text-[#C45B6A]" /> Abandoned Cart Alerts
             </h2>
           </div>
@@ -227,7 +227,7 @@ function VisitorsTab() {
         <article className={`${cardShell} overflow-x-auto`}>
           <div className="px-5 pt-5">
             <p className={eyebrow}>Audience</p>
-            <h2 className="font-display mt-1 text-3xl">Viewers & Visitors</h2>
+            <h2 className="font-display mt-1 text-2xl sm:text-3xl">Viewers & Visitors</h2>
           </div>
           <table className="mt-4 w-full min-w-[760px] text-left text-sm">
             <thead className="border-y border-[#EAE2DC] text-[10px] uppercase tracking-[0.14em] text-[#8A7464]">
@@ -288,7 +288,7 @@ function VisitorsTab() {
 
         <article className={`${cardShell} p-5`}>
           <p className={eyebrow}>Attention</p>
-          <h2 className="font-display mt-1 text-3xl">Most Viewed</h2>
+          <h2 className="font-display mt-1 text-2xl sm:text-3xl">Most Viewed</h2>
           <ol className="mt-4 space-y-3">
             {topViewed.map(({ product, views }, index) => (
               <li key={product.id} className="flex items-center gap-3">
@@ -377,7 +377,7 @@ function BuyersTab() {
       <article className={`${cardShell} overflow-x-auto`}>
         <div className="px-5 pt-5">
           <p className={eyebrow}>Revenue</p>
-          <h2 className="font-display mt-1 text-3xl">Confirmed Buyers</h2>
+          <h2 className="font-display mt-1 text-2xl sm:text-3xl">Confirmed Buyers</h2>
         </div>
         <table className="mt-4 w-full min-w-[860px] text-left text-sm">
           <thead className="border-y border-[#EAE2DC] text-[10px] uppercase tracking-[0.14em] text-[#8A7464]">
@@ -505,7 +505,7 @@ function TrendsTab() {
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className={eyebrow}>Seasonality</p>
-            <h2 className="font-display mt-1 text-3xl">Revenue Trends</h2>
+            <h2 className="font-display mt-1 text-2xl sm:text-3xl">Revenue Trends</h2>
             {peak && peak.total > 0 && (
               <p className="mt-1 text-xs text-[#8A7464]">
                 Peak: <strong className="text-[#1C1416]">{peak.label}</strong> · {formatPrice(peak.total)}
@@ -554,7 +554,7 @@ function TrendsTab() {
       <div className="grid gap-5 lg:grid-cols-2">
         <article className={`${cardShell} p-5`}>
           <p className={eyebrow}>Conversion</p>
-          <h2 className="font-display mt-1 text-3xl">Product Attention Funnel</h2>
+          <h2 className="font-display mt-1 text-2xl sm:text-3xl">Product Attention Funnel</h2>
           <div className="mt-5 space-y-4">
             {funnel.map((stage, index) => {
               const Icon = stage.icon;
@@ -591,7 +591,7 @@ function TrendsTab() {
 
         <article className={`${cardShell} p-5`}>
           <p className={eyebrow}>Location</p>
-          <h2 className="font-display mt-1 text-3xl">City-Wise Breakdown</h2>
+          <h2 className="font-display mt-1 text-2xl sm:text-3xl">City-Wise Breakdown</h2>
           <ul className="mt-5 space-y-3">
             {cities.map((row) => (
               <li key={row.city}>

@@ -14,8 +14,8 @@ export function SiteFooter() {
 
   return (
     <>
-      <footer className="site-footer px-6 py-12 lg:px-10 lg:py-16">
-        <div className="mx-auto grid max-w-[1280px] gap-10 md:grid-cols-[1.4fr_1fr_1fr] md:gap-12">
+      <footer className="site-footer px-4 py-12 sm:px-6 lg:px-10 lg:py-16">
+        <div className="mx-auto grid max-w-[1380px] gap-10 md:grid-cols-[1.4fr_1fr_1fr] md:gap-12">
           <div>
             <Link href="/" className="brand-wordmark text-[26px]">
               VELMORA<span className="brand-period">.</span>
@@ -69,7 +69,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="footer-bottom mx-auto mt-11 flex max-w-[1280px] flex-col justify-between gap-3 pt-5 text-[10px] uppercase tracking-[0.14em] text-muted-foreground sm:flex-row sm:items-center">
+        <div className="footer-bottom mx-auto mt-11 flex max-w-[1380px] flex-col justify-between gap-3 pt-5 text-[10px] uppercase tracking-[0.14em] text-muted-foreground sm:flex-row sm:items-center">
           <span>© 2026 VELMORA. Made to feel like you.</span>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             {policyDocs.map((policy) => (

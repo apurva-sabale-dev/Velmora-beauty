@@ -23,10 +23,10 @@ function Login() {
   }, [currentCustomer, cart.length, router]);
 
   return (
-    <section className="mx-auto grid max-w-[980px] gap-10 px-6 py-14 md:grid-cols-[0.9fr_1.1fr] lg:px-10 lg:py-20">
+    <section className="mx-auto grid max-w-[980px] gap-10 px-4 py-14 sm:px-6 md:grid-cols-[0.9fr_1.1fr] lg:px-10 lg:py-20">
       <div>
         <p className="eyebrow">Velmora members</p>
-        <h1 className="font-display mt-3 text-5xl leading-none">Your ritual, remembered.</h1>
+        <h1 className="font-display mt-3 text-4xl leading-none sm:text-5xl">Your ritual, remembered.</h1>
         <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
           Sign in to place orders, track deliveries, and collect Velmora Glow Points on every purchase — redeemable on
           your next order.

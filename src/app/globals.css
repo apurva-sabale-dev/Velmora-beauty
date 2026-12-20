@@ -54,6 +54,11 @@
   border-color: var(--border);
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
@@ -405,9 +410,29 @@ body {
 .journal-heading h2,
 .newsletter-section h2,
 .ai-heading h2 {
-  font-size: clamp(2.55rem, 3.6vw, 3.45rem);
+  font-size: clamp(1.9rem, 3.6vw, 3.45rem);
   font-weight: 500;
   line-height: 1.05;
+}
+
+@media (min-width: 640px) {
+  .section-heading h2,
+  .routine-copy h2,
+  .journal-heading h2,
+  .newsletter-section h2,
+  .ai-heading h2 {
+    font-size: clamp(2.3rem, 3.6vw, 3.45rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-heading h2,
+  .routine-copy h2,
+  .journal-heading h2,
+  .newsletter-section h2,
+  .ai-heading h2 {
+    font-size: clamp(2.55rem, 3.6vw, 3.45rem);
+  }
 }
 
 .category-image-wrap {

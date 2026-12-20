@@ -31,10 +31,10 @@ function Account() {
 
   if (!currentCustomer) {
     return (
-      <section className="mx-auto grid max-w-[980px] gap-10 px-6 py-14 md:grid-cols-[0.9fr_1.1fr] lg:px-10 lg:py-20">
+      <section className="mx-auto grid max-w-[980px] gap-10 px-4 py-14 sm:px-6 md:grid-cols-[0.9fr_1.1fr] lg:px-10 lg:py-20">
         <div>
           <p className="eyebrow">Your account</p>
-          <h1 className="font-display mt-3 text-5xl leading-none">Sign in to see your orders.</h1>
+          <h1 className="font-display mt-3 text-4xl leading-none sm:text-5xl">Sign in to see your orders.</h1>
           <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
             Track every delivery step by step and see the Velmora Glow Points you’ve earned.
           </p>
@@ -54,16 +54,16 @@ function Account() {
   const redeemed = mine.reduce((sum, order) => sum + (order.pointsUsed ?? 0), 0);
 
   return (
-    <section className="mx-auto max-w-[1080px] px-6 py-14 lg:px-10 lg:py-20">
+    <section className="mx-auto max-w-[1080px] px-4 py-14 sm:px-6 lg:px-10 lg:py-20">
       <p className="eyebrow">Your account</p>
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-        <h1 className="font-display text-5xl leading-none">Hello, {currentCustomer.name.split(" ")[0]}.</h1>
+        <h1 className="font-display text-4xl leading-none sm:text-5xl">Hello, {currentCustomer.name.split(" ")[0]}.</h1>
         <Button variant="outline" className="h-10 rounded-none text-xs uppercase tracking-[0.12em]" onClick={logout}>
           Sign out
         </Button>
       </div>
 
-      <div className="mt-8 grid gap-4 md:grid-cols-3">
+      <div className="mt-8 grid gap-4 sm:grid-cols-3">
         <div className="border border-border p-6">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">Profile</p>
           <p className="font-display mt-3 text-2xl">{currentCustomer.name}</p>
@@ -98,7 +98,7 @@ function Account() {
       </div>
 
       <div className="mt-12 flex flex-wrap items-end justify-between gap-3">
-        <h2 className="font-display text-4xl">Order tracker</h2>
+        <h2 className="font-display text-3xl sm:text-4xl">Order tracker</h2>
         <p className="inline-flex items-center gap-2 text-xs text-muted-foreground">
           <span className="relative flex size-2">
             <span className="absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-60" />
@@ -169,7 +169,7 @@ function OrderTracker({ order }: { order: MockOrder }) {
                 >
                   <Icon className="size-3.5" />
                 </span>
-                <span className={`mt-2 text-[11px] uppercase tracking-[0.1em] ${done ? "text-foreground" : "text-muted-foreground"}`}>
+                <span className={`mt-2 text-[10px] uppercase leading-tight tracking-[0.06em] sm:text-[11px] sm:tracking-[0.1em] ${done ? "text-foreground" : "text-muted-foreground"}`}>
                   {step.label}
                 </span>
                 <span className="mt-0.5 hidden text-[11px] text-muted-foreground sm:block">{step.note}</span>

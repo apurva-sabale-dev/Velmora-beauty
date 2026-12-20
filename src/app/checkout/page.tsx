@@ -24,9 +24,9 @@ function CheckoutFlow() {
   if (!hydrated) return <section className="min-h-[60vh]" aria-busy="true" />;
 
   return (
-    <section className="mx-auto max-w-[980px] px-6 py-12 lg:px-10 lg:py-16">
+    <section className="mx-auto max-w-[980px] px-4 py-12 sm:px-6 lg:px-10 lg:py-16">
       <p className="eyebrow">Checkout</p>
-      <h1 className="font-display mt-3 text-5xl">A lovely choice.</h1>
+      <h1 className="font-display mt-3 text-4xl sm:text-5xl">A lovely choice.</h1>
       {currentCustomer ? (
         <CheckoutForm key={currentCustomer.id} customerAccount={currentCustomer} />
       ) : !cart.length ? (
@@ -149,7 +149,7 @@ function CheckoutForm({ customerAccount }: { customerAccount: PublicCustomer }) 
           <span className="inline-flex size-10 items-center justify-center border border-primary text-primary">
             <Check className="size-4" />
           </span>
-          <h2 className="font-display mt-4 text-4xl">That’s a lovely choice.</h2>
+          <h2 className="font-display mt-4 text-3xl sm:text-4xl">That’s a lovely choice.</h2>
           <p className="mt-3 text-sm text-muted-foreground">
             {order.id} is live in Admin → Orders. {order.paymentMethod} · {formatPrice(order.total)}
           </p>

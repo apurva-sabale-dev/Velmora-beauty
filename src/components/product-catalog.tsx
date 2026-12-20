@@ -57,8 +57,8 @@ export function ProductCatalog({
         active={activePill}
         onSelect={selectPill}
       />
-      <section className="px-6 pb-16 pt-6 lg:px-10 lg:pb-20">
-        <div className="mx-auto max-w-[1280px]">
+      <section className="px-4 pb-16 pt-6 sm:px-6 lg:px-10 lg:pb-20">
+        <div className="mx-auto max-w-[1380px]">
           <div className="flex justify-end">
             <label className="flex items-center gap-2 text-[12px] text-[#8A7464]">
               Sort by

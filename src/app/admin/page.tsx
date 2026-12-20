@@ -404,7 +404,7 @@ export default function AdminPage() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-[10px] uppercase tracking-[0.22em] text-[#A8845A]">VELMORA. command center</p>
-              <h1 className="font-display mt-2 text-4xl tracking-tight md:text-5xl">
+              <h1 className="font-display mt-2 text-3xl tracking-tight sm:text-4xl md:text-5xl">
                 {tab === "overview"
                   ? "At a glance"
                   : tab === "products"
@@ -663,7 +663,7 @@ export default function AdminPage() {
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p className="text-[10px] uppercase tracking-[0.18em] text-[#A8845A]">Product drawer</p>
-                <h2 className="font-display mt-1 text-3xl">{editingId ? "Edit formula" : "New formula"}</h2>
+                <h2 className="font-display mt-1 text-2xl sm:text-3xl">{editingId ? "Edit formula" : "New formula"}</h2>
               </div>
               <button type="button" aria-label="Close product drawer" onClick={() => setDrawerOpen(false)}>
                 <X className="size-4" />
@@ -856,7 +856,7 @@ export default function AdminPage() {
             <div className="flex items-start justify-between">
               <div>
                 <p className="text-[10px] uppercase tracking-[0.18em] text-[#A8845A]">Invoice preview</p>
-                <h2 id="invoice-title" className="font-display mt-1 text-3xl">
+                <h2 id="invoice-title" className="font-display mt-1 text-2xl sm:text-3xl">
                   {invoice.id}
                 </h2>
               </div>
@@ -973,7 +973,7 @@ function Overview({
       <div className="grid gap-4 lg:grid-cols-[1.3fr_0.8fr]">
         <article className={`${cardShell} p-5`}>
           <p className="text-[10px] uppercase tracking-[0.16em] text-[#A8845A]">Last seven days</p>
-          <h2 className="font-display mt-1 text-3xl">7-Day Revenue Chart</h2>
+          <h2 className="font-display mt-1 text-2xl sm:text-3xl">7-Day Revenue Chart</h2>
           <svg viewBox="0 0 640 180" className="mt-4 h-44 w-full" role="img" aria-label="Seven day revenue chart">
             <defs>
               <linearGradient id="revenue-fill" x1="0" y1="0" x2="0" y2="1">
@@ -996,7 +996,7 @@ function Overview({
 
         <article className={`${cardShell} p-5`}>
           <p className="text-[10px] uppercase tracking-[0.16em] text-[#A8845A]">Share of revenue</p>
-          <h2 className="font-display mt-1 text-3xl">Category Performance</h2>
+          <h2 className="font-display mt-1 text-2xl sm:text-3xl">Category Performance</h2>
           <ul className="mt-5 space-y-3">
             {categoryShare.map((category) => (
               <li key={category.name}>
@@ -1036,7 +1036,7 @@ function Overview({
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <p className="text-[10px] uppercase tracking-[0.16em] text-[#A8845A]">Inventory watch</p>
-            <h2 className="font-display mt-1 text-3xl">Smart Low-Stock Auto-Restock</h2>
+            <h2 className="font-display mt-1 text-2xl sm:text-3xl">Smart Low-Stock Auto-Restock</h2>
           </div>
           {recent.length > 0 && (
             <p className="text-xs text-[#8A7464]">
@@ -1093,7 +1093,7 @@ function PromoManager({
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-[10px] uppercase tracking-[0.16em] text-[#A8845A]">Merchandising</p>
-          <h2 className="font-display mt-1 text-3xl">Luxury Promo Code Manager</h2>
+          <h2 className="font-display mt-1 text-2xl sm:text-3xl">Luxury Promo Code Manager</h2>
         </div>
         <p className="text-xs text-[#8A7464]">Create and toggle codes like VELMORA15 or GLOW20.</p>
       </div>

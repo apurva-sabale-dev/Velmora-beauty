@@ -224,7 +224,7 @@ export function HeroCarousel({ onShop }: { onShop: () => void }) {
           LOVE, ALWAYS
         </span>
       </div>
-      <div className="mx-auto flex w-full max-w-[1280px] shrink-0 items-center justify-between px-6 py-1.5 text-[9px] uppercase tracking-[0.12em] text-mist lg:px-10 lg:py-2">
+      <div className="mx-auto flex w-full max-w-[1380px] shrink-0 items-center justify-between px-4 py-1.5 sm:px-6 text-[9px] uppercase tracking-[0.12em] text-mist lg:px-10 lg:py-2">
         <span>Made for your every day</span>
         <a href="#highlights" className="inline-flex items-center gap-2 hover:text-ink">
           A world of VELMORA ↓

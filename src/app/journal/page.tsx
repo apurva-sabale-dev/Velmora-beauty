@@ -12,9 +12,9 @@ export default function JournalPage() {
 
   return (
     <StorefrontShell>
-      <section className="mx-auto max-w-[1280px] px-6 py-12 lg:px-10 lg:py-16">
+      <section className="mx-auto max-w-[1380px] px-4 py-12 sm:px-6 lg:px-10 lg:py-16">
         <p className="eyebrow">Notes from the mirror</p>
-        <h1 className="font-display mt-3 text-5xl md:text-6xl">
+        <h1 className="font-display mt-3 text-4xl sm:text-5xl md:text-6xl">
           A little <em>beauty talk.</em>
         </h1>
         <p className="mt-3 text-xs uppercase tracking-[0.14em] text-muted-foreground">The VELMORA journal · Vol. 01</p>

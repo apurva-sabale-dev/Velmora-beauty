@@ -26,7 +26,7 @@ export function SiteHeader({
 
   return (
     <header className="site-header sticky top-0 z-30 border-b border-border/70 bg-background/95 backdrop-blur-sm">
-      <div className="relative mx-auto flex h-[56px] max-w-[1280px] items-center justify-between gap-3 px-6 lg:h-[58px] lg:px-10">
+      <div className="relative mx-auto flex h-[56px] max-w-[1380px] items-center justify-between gap-3 px-4 sm:px-6 lg:h-[58px] lg:px-10">
         <Button
           aria-label="Open menu"
           variant="ghost"

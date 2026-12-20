@@ -67,7 +67,7 @@ function HomeFold() {
         </div>
       </div>
 
-      <section id="highlights" className="mx-auto max-w-[1280px] px-6 py-12 lg:px-10 lg:py-16">
+      <section id="highlights" className="mx-auto max-w-[1380px] px-4 py-12 sm:px-6 lg:px-10 lg:py-16">
         <div className="section-heading flex flex-wrap items-end justify-between gap-5">
           <div>
             <p className="eyebrow">Your ritual, your rules</p>
@@ -122,14 +122,14 @@ function HomeFold() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1280px] px-6 py-12 lg:px-10 lg:py-16">
+      <section className="mx-auto max-w-[1380px] px-4 py-12 sm:px-6 lg:px-10 lg:py-16">
         <div className="section-heading">
           <p className="eyebrow">From the shelf</p>
           <h2>
             Little things. <em>Big love.</em>
           </h2>
         </div>
-        <div className="mt-10 grid grid-cols-2 gap-x-3 gap-y-7 md:grid-cols-4 lg:gap-x-5">
+        <div className="mt-10 grid grid-cols-2 gap-x-3 gap-y-7 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-4">
           {featured.map((product) => (
             <ProductCard
               key={product.id}
@@ -143,14 +143,14 @@ function HomeFold() {
         </div>
       </section>
 
-      <section className="border-y border-border/60 bg-secondary/35 px-6 py-12 lg:px-10 lg:py-16">
-        <div className="mx-auto max-w-[1280px]">
+      <section className="border-y border-border/60 bg-secondary/35 px-4 py-12 sm:px-6 lg:px-10 lg:py-16">
+        <div className="mx-auto max-w-[1380px]">
           <div className="flex flex-wrap items-end justify-between gap-5">
             <div>
               <p className="eyebrow">
                 <Sparkles className="size-3" /> VELMORA intelligence
               </p>
-              <h2 className="font-display mt-2 text-4xl md:text-5xl">
+              <h2 className="font-display mt-2 text-3xl sm:text-4xl md:text-5xl">
                 AI Beauty <em>Studio.</em>
               </h2>
             </div>
@@ -158,7 +158,7 @@ function HomeFold() {
               Four tools, ready when you are. Open the studio for the full experience.
             </p>
           </div>
-          <div className="mt-8 grid gap-3 md:grid-cols-4">
+          <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {AI_TEASERS.map((tool) => (
               <Link key={tool.title} href="/ai-studio" className="ai-tool-card block">
                 <h3>{tool.title}</h3>
@@ -175,7 +175,7 @@ function HomeFold() {
         </div>
       </section>
 
-      <section className="routine-section mx-auto grid max-w-[1280px] grid-cols-1 md:grid-cols-[0.95fr_1.05fr]">
+      <section className="routine-section mx-auto grid max-w-[1380px] grid-cols-1 md:grid-cols-[0.95fr_1.05fr]">
         <div className="routine-art relative min-h-[300px] overflow-hidden md:min-h-[460px]">
           <Image
             src={IMG.skincare}
