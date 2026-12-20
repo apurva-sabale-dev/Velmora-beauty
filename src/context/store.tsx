@@ -138,7 +138,10 @@ export type PromoCode = {
   flat?: number;
 };
 
+export const NEWSLETTER_CODE = "VELMORA10";
+
 const INITIAL_PROMOS: PromoCode[] = [
+  { code: NEWSLETTER_CODE, percent: 10, active: true },
   { code: "VELMORA15", percent: 15, active: true },
   { code: "GLOW20", percent: 20, active: true },
   { code: "GLOW100", percent: 0, flat: 100, active: true },

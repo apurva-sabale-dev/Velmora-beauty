@@ -1151,6 +1151,39 @@ body {
   }
 }
 
+@media print {
+  body:has(.receipt-sheet) * {
+    visibility: hidden;
+  }
+
+  body:has(.receipt-sheet) .receipt-sheet,
+  body:has(.receipt-sheet) .receipt-sheet * {
+    visibility: visible;
+  }
+
+  body:has(.receipt-sheet) .receipt-overlay {
+    position: absolute;
+    background: none;
+    backdrop-filter: none;
+    align-items: flex-start;
+  }
+
+  body:has(.receipt-sheet) .receipt-sheet {
+    position: absolute;
+    top: 0;
+    left: 0;
+    max-width: none;
+    max-height: none;
+    overflow: visible;
+    border: 0;
+    box-shadow: none;
+  }
+
+  body:has(.receipt-sheet) .receipt-actions {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

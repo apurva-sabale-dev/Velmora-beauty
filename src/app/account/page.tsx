@@ -1,8 +1,10 @@
 "use client";
 
+import { useCallback, useState } from "react";
 import Link from "next/link";
-import { Check, CircleX, MapPin, Package, PackageCheck, Sparkles, Truck } from "lucide-react";
+import { Check, CircleX, MapPin, Package, PackageCheck, ReceiptText, Sparkles, Truck } from "lucide-react";
 import { AuthForm } from "@/components/auth-form";
+import { OrderReceiptModal } from "@/components/order-receipt-modal";
 import { StorefrontShell } from "@/components/storefront-shell";
 import { Button } from "@/components/ui/button";
 import { useStore } from "@/context/store";
@@ -26,6 +28,8 @@ export default function AccountPage() {
 
 function Account() {
   const { currentCustomer, orders, logout, hydrated } = useStore();
+  const [receipt, setReceipt] = useState<MockOrder | null>(null);
+  const closeReceipt = useCallback(() => setReceipt(null), []);
 
   if (!hydrated) return <section className="min-h-[60vh]" aria-busy="true" />;
 
@@ -111,7 +115,7 @@ function Account() {
       {mine.length ? (
         <ul className="mt-6 space-y-5">
           {mine.map((order) => (
-            <OrderTracker key={order.id} order={order} />
+            <OrderTracker key={order.id} order={order} onReceipt={() => setReceipt(order)} />
           ))}
         </ul>
       ) : (
@@ -120,11 +124,12 @@ function Account() {
           <p className="mt-2 text-sm text-muted-foreground">Your first order will appear here with live tracking.</p>
         </div>
       )}
+      <OrderReceiptModal order={receipt} onClose={closeReceipt} />
     </section>
   );
 }
 
-function OrderTracker({ order }: { order: MockOrder }) {
+function OrderTracker({ order, onReceipt }: { order: MockOrder; onReceipt: () => void }) {
   const cancelled = order.status === "Cancelled";
   const current = STEPS.findIndex((step) => step.status === order.status);
 
@@ -140,6 +145,13 @@ function OrderTracker({ order }: { order: MockOrder }) {
         <div className="text-right">
           <p className="text-lg font-medium">{formatPrice(order.total)}</p>
           {Boolean(order.pointsEarned) && <p className="text-[11px] text-primary">+{order.pointsEarned} Glow Points</p>}
+          <button
+            type="button"
+            onClick={onReceipt}
+            className="mt-2 inline-flex h-9 items-center gap-1.5 border border-foreground/25 px-3 text-[10px] uppercase tracking-[0.12em] transition-colors hover:border-primary hover:text-primary"
+          >
+            <ReceiptText className="size-3.5" /> View receipt
+          </button>
         </div>
       </div>
 

@@ -22,18 +22,30 @@ const cormorant = Cormorant_Garamond({
   display: "swap",
 });
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://velmora-beauty-two.vercel.app";
+const SITE_TITLE = "VELMORA. | Everyday Beauty, Beautifully You";
+const SHARE_DESCRIPTION =
+  "Luxury makeup, skincare, haircare and bodycare for every shade, plus a Gemini-powered AI Beauty Studio for skin scans, routines and shade matching.";
+
 export const metadata: Metadata = {
-  title: "VELMORA. | Everyday Beauty, Beautifully You",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
   description:
     "Discover thoughtfully made makeup, skincare, haircare and bodycare at VELMORA. Beauty essentials for every shade, style and day.",
+  applicationName: "VELMORA",
+  keywords: ["Velmora", "beauty", "makeup", "skincare", "haircare", "bodycare", "AI beauty studio", "India"],
   openGraph: {
-    title: "VELMORA. | Everyday Beauty, Beautifully You",
-    description: "Beauty essentials made for every shade, every style and every day.",
+    title: SITE_TITLE,
+    description: SHARE_DESCRIPTION,
+    url: "/",
+    siteName: "VELMORA",
+    locale: "en_IN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "VELMORA. | Everyday Beauty, Beautifully You",
+    title: SITE_TITLE,
+    description: SHARE_DESCRIPTION,
   },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
