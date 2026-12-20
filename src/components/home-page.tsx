@@ -53,8 +53,10 @@ function HomeFold() {
   return (
     <>
       <div className="above-fold flex flex-col">
-        <div className="announcement-bar flex h-8 shrink-0 items-center justify-center gap-2 px-4 text-center text-[9px] font-medium uppercase tracking-[0.12em]">
-          <Sparkles className="size-2.5" aria-hidden="true" /> A little beauty, delivered free on orders over ₹499{" "}
+        <div className="announcement-bar flex h-8 shrink-0 items-center justify-center gap-2 whitespace-nowrap px-4 text-center text-[9px] font-medium uppercase tracking-[0.12em]">
+          <Sparkles className="size-2.5 shrink-0" aria-hidden="true" />
+          <span className="sm:hidden">Free delivery on orders over ₹499</span>
+          <span className="hidden sm:inline">A little beauty, delivered free on orders over ₹499</span>
           <span aria-hidden="true">✳</span>
         </div>
         <div className="site-header-fold shrink-0">

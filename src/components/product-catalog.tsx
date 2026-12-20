@@ -77,7 +77,7 @@ export function ProductCatalog({
           </div>
 
           {visibleProducts.length ? (
-            <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-12">
+            <div className="mt-6 grid grid-cols-2 gap-x-3 gap-y-8 sm:grid-cols-3 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-12">
               {visibleProducts.map((product) => (
                 <ProductCard
                   key={product.id}

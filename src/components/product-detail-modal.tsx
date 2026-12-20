@@ -69,7 +69,7 @@ export function ProductDetailModal({
         role="dialog"
         aria-modal="true"
         aria-labelledby="product-quickview-title"
-        className="relative max-h-[92vh] w-full max-w-[920px] overflow-y-auto border border-border bg-background shadow-[0_24px_60px_oklch(25%_0.04_350_/_0.18)]"
+        className="relative max-h-[90dvh] w-full max-w-[920px] sm:max-h-[92vh] overflow-y-auto border border-border bg-background shadow-[0_24px_60px_oklch(25%_0.04_350_/_0.18)]"
         onClick={(event) => event.stopPropagation()}
       >
         <button
@@ -97,7 +97,7 @@ export function ProductDetailModal({
             )}
           </div>
 
-          <form onSubmit={submit} className="flex flex-col px-6 py-7 md:px-8 md:py-9">
+          <form onSubmit={submit} className="flex flex-col px-4 py-6 sm:px-8 sm:py-8 md:py-9">
             <p className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
               {product.category} · {product.type}
             </p>
@@ -205,22 +205,26 @@ export function ProductDetailModal({
           </form>
         </div>
         {partner && (
-          <section className="border-t border-border px-6 py-7 md:px-8" aria-labelledby="ritual-bundle-title">
+          <section className="border-t border-border px-4 py-6 sm:px-8 sm:py-7" aria-labelledby="ritual-bundle-title">
             <p className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">Frequently bought together</p>
             <h3 id="ritual-bundle-title" className="font-display mt-1 text-3xl">
               Complete the Ritual
             </h3>
             <div className="mt-5 flex flex-wrap items-center gap-4">
-              <div className="flex items-center gap-3">
+              <div className="flex w-full items-center gap-2 sm:w-auto sm:gap-3">
                 <BundleItem product={live} note={variant} />
                 <Plus className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
                 <BundleItem product={partner} note={variantOptions(partner)?.options[0]} />
               </div>
-              <div className="ml-auto flex flex-col items-start gap-2 sm:items-end">
+              <div className="flex w-full flex-col items-start gap-2 sm:ml-auto sm:w-auto sm:items-end">
                 <p className="text-sm">
                   Ritual total <strong className="text-base">{formatPrice(live.price + partner.price)}</strong>
                 </p>
-                <Button type="button" onClick={addCombo} className="h-11 rounded-none px-5 text-xs uppercase tracking-[0.12em]">
+                <Button
+                  type="button"
+                  onClick={addCombo}
+                  className="h-11 w-full rounded-none px-5 text-xs uppercase tracking-[0.12em] sm:w-auto"
+                >
                   <ShoppingBag className="size-4" /> Add Combo to Bag
                 </Button>
               </div>
@@ -235,8 +239,8 @@ export function ProductDetailModal({
 
 function BundleItem({ product, note }: { product: Product; note?: string }) {
   return (
-    <div className="flex w-[180px] items-center gap-3">
-      <div className="relative size-16 shrink-0 overflow-hidden bg-secondary/40">
+    <div className="flex min-w-0 flex-1 items-center gap-2.5 sm:w-[180px] sm:flex-none sm:gap-3">
+      <div className="relative size-14 shrink-0 sm:size-16 overflow-hidden bg-secondary/40">
         {product.image.startsWith("data:") ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img src={product.image} alt="" className="h-full w-full object-cover" />
@@ -283,7 +287,7 @@ function CustomerReviews({ productId, rating }: { productId: string; rating: num
   };
 
   return (
-    <section className="border-t border-border px-6 py-7 md:px-8" aria-labelledby="customer-reviews-title">
+    <section className="border-t border-border px-4 py-6 sm:px-8 sm:py-7" aria-labelledby="customer-reviews-title">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted-foreground">Customer Reviews</p>

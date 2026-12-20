@@ -79,7 +79,11 @@ export function AiStudioSection({ compact = false }: { compact?: boolean }) {
           </p>
         </div>
 
-        <div className="mt-8 grid gap-3 md:mt-10 md:grid-cols-4">
+        <div
+          className="-mx-6 mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto px-6 pb-2 md:mx-0 md:mt-10 md:grid md:grid-cols-4 md:overflow-visible md:px-0 md:pb-0"
+          role="tablist"
+          aria-label="AI Studio tools"
+        >
           {tools.map((tool) => {
             const Icon = tool.icon;
             const selected = active === tool.id;
@@ -87,7 +91,9 @@ export function AiStudioSection({ compact = false }: { compact?: boolean }) {
               <button
                 key={tool.id}
                 type="button"
-                className={`ai-tool-card text-left ${selected ? "border-primary" : ""}`}
+                role="tab"
+                aria-selected={selected}
+                className={`ai-tool-card w-[72vw] max-w-[270px] shrink-0 snap-start text-left md:w-auto md:max-w-none ${selected ? "border-primary" : ""}`}
                 onClick={() => setActive(tool.id)}
               >
                 <Icon className="size-5 text-primary" />

@@ -11,6 +11,7 @@ const slides = [
     id: 1,
     image: "/velmora/hero-slide-1.jpg",
     alt: "Confident woman in soft rose-toned makeup",
+    focus: "object-[65%_22%]",
     imageClass: "",
     eyebrow: "A softer kind of statement",
     title: (
@@ -34,6 +35,7 @@ const slides = [
     id: 2,
     image: "/velmora/hero-slide-2.jpg",
     alt: "Close-up dewy glass-skin beauty portrait",
+    focus: "object-[28%_24%]",
     imageClass: "",
     eyebrow: "Intelligent radiance",
     title: (
@@ -57,6 +59,7 @@ const slides = [
     id: 3,
     image: "/velmora/hero-slide-3.jpg",
     alt: "Editorial velvet lip and glow beauty portrait",
+    focus: "object-[68%_22%]",
     imageClass: "brightness-110 contrast-95",
     eyebrow: "Shade intelligence",
     title: (
@@ -118,14 +121,14 @@ export function HeroCarousel({ onShop }: { onShop: () => void }) {
             <img
               src={slide.image}
               alt={slide.alt}
-              className={`h-full w-full object-cover object-[75%_34%] ${slide.imageClass}`}
+              className={`h-full w-full object-cover ${slide.focus} md:object-[75%_34%] ${slide.imageClass}`}
               decoding="async"
               fetchPriority={index === 0 ? "high" : "auto"}
             />
           </motion.div>
         </AnimatePresence>
 
-        <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-r from-[#261B1F]/42 via-[#261B1F]/15 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-t from-[#24181C]/65 via-[#24181C]/25 to-transparent md:bg-gradient-to-r md:from-[#261B1F]/42 md:via-[#261B1F]/15" />
 
         <div className="relative z-30 flex h-full min-h-0 flex-col justify-end px-5 pb-5 pt-10 md:justify-center md:px-9 md:pb-6 lg:px-12 lg:pb-7">
           <AnimatePresence mode="wait">
