@@ -182,7 +182,7 @@ function HomeFold() {
             alt="A dewy serum and cream for a soothing skincare ritual"
             width={1024}
             height={1024}
-            className="h-full w-full object-cover"
+            className="h-full w-full object-cover object-[center_20%] md:object-center"
           />
           <span className="routine-stamp">
             A little ritual

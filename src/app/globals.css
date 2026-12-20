@@ -426,6 +426,22 @@ body {
   transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
+@media (max-width: 767.98px) {
+  .category-image-wrap {
+    aspect-ratio: 4 / 5;
+  }
+
+  .category-image-wrap img {
+    object-position: center 25%;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 767.98px) {
+  .category-image-wrap {
+    aspect-ratio: 3 / 4;
+  }
+}
+
 /* Keep category tiles evenly bright on laptop */
 .category-tile-makeup .category-image-wrap img,
 .category-tile-bodycare .category-image-wrap img {
